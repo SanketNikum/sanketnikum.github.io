@@ -1,20 +1,20 @@
 // ==================== PRELOAD IMAGES ====================
 const imageUrls = [
-  'photos/TopMainPhoto.jpg',
-  'photos/main.jpg',
-  'photos/happy.JPG',
-  'photos/usFairytaleImag.JPG',
-  'photos/usClose.JPG',
-  'photos/usTogether.JPG',
-  'photos/usOnFestival.JPG',
-  'photos/usDramatic.JPG',
-  'photos/usPosingTogether.jpg',
-  'photos/lightOfLove.jpg',
-  'photos/modelUs.jpg',
-  'photos/meGivingRose.jpg',
-  'photos/usPosingInMall.jpg',
-  'photos/fun.jpg',
-  'photos/happy1.jpg'
+  'images/TopMainPhoto.jpg',
+  'images/main.jpg',
+  'images/happy.JPG',
+  'images/usFairytaleImag.JPG',
+  'images/usClose.JPG',
+  'images/usTogether.JPG',
+  'images/usOnFestival.JPG',
+  'images/usDramatic.JPG',
+  'images/usPosingTogether.jpg',
+  'images/lightOfLove.jpg',
+  'images/modelUs.jpg',
+  'images/meGivingRose.jpg',
+  'images/usPosingInMall.jpg',
+  'images/fun.jpg',
+  'images/happy1.jpg'
 ];
 imageUrls.forEach(src => {
   const img = new Image();
