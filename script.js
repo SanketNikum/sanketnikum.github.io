@@ -267,27 +267,18 @@ document.head.appendChild(fallStyle);
 
 // ==================== COUNTDOWN TIMER ====================
 function startCountdown() {
-  const futureDate = new Date('February 14, 2026 00:00:00').getTime();
+    const startDate = new Date('July 10, 2024').getTime();
 
-  const countdownInterval = setInterval(function () {
-    const now = new Date().getTime();
-    const distance = futureDate - now;
+    setInterval(function () {
+        const now = new Date().getTime();
+        const distance = now - startDate; // Counting UP from your confession
 
-    if (distance < 0) {
-      clearInterval(countdownInterval);
-      document.getElementById('countdown').innerHTML = '🎉 Happy Valentines Day Mauuuuu Babyyyyyyy ❤️';
-      return;
-    }
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
 
-    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-
-    document.getElementById('countdown').innerHTML =
-      `Our first anniversary in: ${days} days, ${hours} hours, ${minutes} minutes ❤️`;
-  }, 1000);
+        document.getElementById('countdown').innerHTML =
+            `We have been writing our story for ${days} beautiful days ❤️`;
+    }, 1000);
 }
-
 // ==================== CONTINUE BUTTON ====================
 document.getElementById('continueBtn').addEventListener('click', function () {
   const foreverScene = document.getElementById('foreverScene');
