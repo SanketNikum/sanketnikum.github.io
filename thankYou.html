@@ -32,6 +32,7 @@ body {
 .thank-you-container {
   text-align: center;
   max-width: 600px;
+  width: 100%;
   background: white;
   padding: 60px 40px;
   border-radius: 20px;
@@ -42,12 +43,13 @@ body {
   font-size: 5em;
   margin-bottom: 30px;
   animation: heartbeat 1.5s ease-in-out infinite;
+  display: block;
 }
 
 @keyframes heartbeat {
   0%, 100% { transform: scale(1); }
-  25% { transform: scale(1.1); }
-  50% { transform: scale(1); }
+  25%       { transform: scale(1.1); }
+  50%       { transform: scale(1); }
 }
 
 h1 {
@@ -84,13 +86,20 @@ p {
   transform: translateY(-5px);
   box-shadow: 0 15px 40px rgba(242, 193, 190, 0.6);
 }
+
+@media (max-width: 480px) {
+  .thank-you-container { padding: 40px 24px; }
+  h1                   { font-size: 2.2em; }
+  p                    { font-size: 1.05em; }
+  .back-btn            { padding: 14px 36px; font-size: 1em; }
+}
 </style>
 </head>
 <body>
 <div class="thank-you-container">
-  <div class="heart-icon">💕</div>
+  <span class="heart-icon">💕</span>
   <h1>Message Received!</h1>
-  <p>Your beautiful words have reached my heart. Thank you for making this moment even more special, my love.</p>
+  <p>Your beautiful words have reached my heart. Thank you for making this moment even more special, my love. 🌹</p>
   <a href="index.html" class="back-btn">Back to Our Story</a>
 </div>
 </body>

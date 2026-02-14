@@ -12,10 +12,17 @@
 <!-- Starry Background Canvas -->
 <canvas id="sparkleCanvas"></canvas>
 
+<!-- Floating Music Player -->
+<div class="music-player" id="musicPlayer">
+  <button class="music-toggle" id="musicToggle" title="Play/Pause Music">
+    <span id="musicIcon">▶</span>
+  </button>
+  <span class="music-label">Our Song</span>
+</div>
+
 <!-- Intro Screen -->
 <div class="intro-screen" id="intro">
   <div class="hearts-container" id="heartsContainer"></div>
-  
   <div class="intro-content">
     <div class="envelope-icon">💌</div>
     <h1 class="intro-title">To My Forever Story</h1>
@@ -29,29 +36,27 @@
 
 <!-- Background Music -->
 <audio id="bgMusic" loop>
-  <source src="music.mp3" type="audio/mpeg">
+  <source src="./music/music.m4a" type="audio/mpeg">
 </audio>
 
 <!-- Main Content -->
 <div class="container hidden" id="mainContent">
-  
+
   <!-- Chapter 1: The First Sight -->
   <section class="story-chapter reveal">
     <div class="chapter-header">
       <span class="chapter-number">Chapter One</span>
       <h2 class="chapter-title">The Day The World Shifted</h2>
     </div>
-    
     <div class="story-content">
       <div class="story-text">
         <p class="opening-line">To My Destiny, Mansi Deshmukh</p>
-        <p class="opening-line">My Dearest Mansi,</p>
+        <p class="opening-line">Mauuuuuuu Babyyyyyyy,</p>
         <p>They say that some people come into your life like a quiet breeze, but when I first saw you, <strong>the world shifted on its axis</strong>.</p>
-        <p>I remember that moment with terrifying clarity—your walk, your "cute-angry" expression that I've grown to adore, and those eyes that made me wonder if I had accidentally stepped into a fairytale.</p>
+        <p>I remember that moment with terrifying clarity—your walk in college i saw you, your "cute-angry" expression that I've grown to adore, and those eyes that made me wonder if I had accidentally stepped into a fairytale.</p>
         <p>In that single second, I didn't just develop a crush; <span class="highlight-text">I fell into a heaven I never wanted to leave.</span></p>
         <p><strong>But destiny is a strange, sometimes cruel thing.</strong></p>
       </div>
-      
       <div class="memory-visual">
         <div class="postcard first-sight-card">
           <div class="postcard-front">
@@ -70,7 +75,6 @@
       <span class="chapter-number">Chapter Two</span>
       <h2 class="chapter-title">When Destiny Felt Cruel</h2>
     </div>
-    
     <div class="story-content reverse">
       <div class="memory-visual">
         <div class="polaroid rotate-left">
@@ -80,10 +84,9 @@
           <p class="polaroid-caption">Us ✨</p>
         </div>
       </div>
-      
       <div class="story-text">
         <p>When I first saw you, I desperately tried to find out who you were, but the universe stayed silent.</p>
-        <p>Then, the second time I saw you, the truth hit me like a physical blow. Of all the people in the world, you were the girlfriend of a good friend of mine. That was the moment I finally learned your name: <strong>Mansi Deshmukh</strong>.</p>
+        <p>Then, the second time I saw you, the truth hit me like a physical blow. That was the moment I finally learned your name: <strong>Mansi Deshmukh</strong>.</p>
         <p>I was devastated. I was sad, upset, and lost, wondering why my heart had chosen someone who felt completely out of reach. I thought destiny was playing a trick on me.</p>
         <p class="confession">I tried to move on, but I couldn't stop the quiet prayers. I looked for you through screens, saving your images just to remind myself of the girl who felt like a beautiful, distant dream. I was deeply, hopelessly attached to a soul who didn't even know I existed.</p>
         <div class="quote-box">
@@ -100,7 +103,6 @@
       <h2 class="chapter-title">The Day My Life Truly Began</h2>
       <p class="chapter-date">February 2, 2024</p>
     </div>
-    
     <div class="milestone-card">
       <div class="milestone-icon">💫</div>
       <h3>God Finally Listened</h3>
@@ -137,14 +139,12 @@
       <h2 class="chapter-title">The Greatest Miracle</h2>
       <p class="chapter-date">July 10, 2024</p>
     </div>
-    
     <div class="story-content">
       <div class="story-text">
         <p class="big-text">By July 10, 2024, I couldn't keep the secret anymore.</p>
         <p>I confessed everything to the girl who had been my "someday" for so many years.</p>
         <p class="highlight-text big-text">The fact that you chose a "dumb guy" like me is the greatest miracle of my life.</p>
       </div>
-      
       <div class="memory-visual">
         <div class="video-postcard">
           <video class="memory-video" controls preload="metadata">
@@ -163,7 +163,6 @@
       <span class="chapter-number">Chapter Five</span>
       <h2 class="chapter-title">Our Happiest Era</h2>
     </div>
-    
     <div class="journey-grid">
       <div class="journey-card">
         <div class="journey-icon">😂</div>
@@ -181,7 +180,6 @@
         <p>Even in disagreement, we learn to love each other deeper</p>
       </div>
     </div>
-    
     <div class="quote-box centered">
       <p class="big-quote">"Since then, it has been the happiest era I've ever known."</p>
     </div>
@@ -192,39 +190,27 @@
     <h3 class="section-title">Our Beautiful Moments</h3>
     <div class="polaroid-grid">
       <div class="polaroid rotate-left">
-        <div class="polaroid-photo">
-          <img src="images/main.jpg" alt="First moments" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/main.jpg" alt="First moments" loading="lazy"></div>
         <p class="polaroid-caption">The beginning</p>
       </div>
       <div class="polaroid rotate-right">
-        <div class="polaroid-photo">
-          <img src="images/happy.JPG" alt="Sweet memories" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/happy.JPG" alt="Sweet memories" loading="lazy"></div>
         <p class="polaroid-caption">Our happiest days</p>
       </div>
       <div class="polaroid rotate-left">
-        <div class="polaroid-photo">
-          <img src="images/usFairytaleImag.JPG" alt="Forever" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/usFairytaleImag.JPG" alt="Forever" loading="lazy"></div>
         <p class="polaroid-caption">Together forever</p>
       </div>
       <div class="polaroid rotate-right">
-        <div class="polaroid-photo">
-          <img src="images/usClose.JPG" alt="Close together" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/usClose.JPG" alt="Close together" loading="lazy"></div>
         <p class="polaroid-caption">Close to you</p>
       </div>
       <div class="polaroid rotate-left">
-        <div class="polaroid-photo">
-          <img src="images/usTogether.JPG" alt="Us together" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/usTogether.JPG" alt="Us together" loading="lazy"></div>
         <p class="polaroid-caption">Always together</p>
       </div>
       <div class="polaroid rotate-right">
-        <div class="polaroid-photo">
-          <img src="images/usOnFestival.JPG" alt="Festival fun" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/usOnFestival.JPG" alt="Festival fun" loading="lazy"></div>
         <p class="polaroid-caption">Festival vibes</p>
       </div>
     </div>
@@ -258,50 +244,36 @@
     </div>
   </section>
 
-  <!-- More Memories Section -->
+  <!-- More Memories -->
   <section class="photo-gallery-section reveal">
     <h3 class="section-title">More Precious Memories</h3>
     <div class="polaroid-grid">
       <div class="polaroid rotate-left">
-        <div class="polaroid-photo">
-          <img src="images/usPosingTogether.jpg" alt="Posing together" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/usPosingTogether.jpg" alt="Posing together" loading="lazy"></div>
         <p class="polaroid-caption">Picture perfect</p>
       </div>
       <div class="polaroid rotate-right">
-        <div class="polaroid-photo">
-          <img src="images/lightOfLove.jpg" alt="Light of love" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/lightOfLove.jpg" alt="Light of love" loading="lazy"></div>
         <p class="polaroid-caption">Light of my life</p>
       </div>
       <div class="polaroid rotate-left">
-        <div class="polaroid-photo">
-          <img src="images/modelUs.jpg" alt="Model couple" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/modelUs.jpg" alt="Model couple" loading="lazy"></div>
         <p class="polaroid-caption">Model moments</p>
       </div>
       <div class="polaroid rotate-right">
-        <div class="polaroid-photo">
-          <img src="images/meGivingRose.jpg" alt="Giving rose" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/meGivingRose.jpg" alt="Giving rose" loading="lazy"></div>
         <p class="polaroid-caption">A rose for you 🌹</p>
       </div>
       <div class="polaroid rotate-left">
-        <div class="polaroid-photo">
-          <img src="images/usPosingInMall.jpg" alt="Mall fun" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/usPosingInMall.jpg" alt="Mall fun" loading="lazy"></div>
         <p class="polaroid-caption">Mall adventures</p>
       </div>
       <div class="polaroid rotate-right">
-        <div class="polaroid-photo">
-          <img src="images/fun.jpg" alt="Fun times" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/fun.jpg" alt="Fun times" loading="lazy"></div>
         <p class="polaroid-caption">Fun times</p>
       </div>
       <div class="polaroid rotate-left">
-        <div class="polaroid-photo">
-          <img src="images/happy1.jpg" alt="Happy moments" loading="lazy">
-        </div>
+        <div class="polaroid-photo"><img src="images/happy1.jpg" alt="Happy moments" loading="lazy"></div>
         <p class="polaroid-caption">Pure happiness</p>
       </div>
     </div>
@@ -313,12 +285,10 @@
       <span class="chapter-number">Chapter Six</span>
       <h2 class="chapter-title">My Promise to You</h2>
     </div>
-    
     <div class="promise-container">
       <div class="promise-intro">
         <p>Mansi, here is my promise to you:</p>
       </div>
-      
       <div class="promise-list">
         <div class="promise-item">
           <div class="promise-icon">👴👵</div>
@@ -333,7 +303,6 @@
           <p>I want to spend the rest of my life completing every dream you've ever had.</p>
         </div>
       </div>
-      
       <div class="promise-closing">
         <p class="big-text">You were once a dream that broke my heart;</p>
         <p class="highlight-text biggest-text">now, you are the reality that makes it whole.</p>
@@ -341,65 +310,53 @@
     </div>
   </section>
 
-  <!-- The Question -->
-<section class="proposal-section reveal">
+  <!-- The Proposal -->
+  <section class="proposal-section reveal">
     <div class="proposal-card">
-        <div class="flower-icon">🌹</div>
-        <h2 class="proposal-question">
-            Mansi, you are the beat of my heart and the light in my soul.<br>
-            <span class="highlight">I don't just want you to be my Valentine today...</span>
-        </h2>
-        <p class="proposal-subtext">I want you to be mine for every Valentine's Day for the rest of our lives. Will you
-            stay by my side forever?</p>
-
-        <div class="button-container" id="buttonContainer">
-            <button class="yes-btn" id="yesBtn">
-                <span>Yes, A Thousand Times Yes! ♡</span>
-            </button>
-            <button class="no-btn" id="noBtn">
-                <span>No</span>
-            </button>
-        </div>
+      <div class="flower-icon">🌹</div>
+      <h2 class="proposal-question">
+        Mansi, you are the beat of my heart and the light in my soul.<br>
+        <span class="highlight">I don't just want you to be my Valentine today...</span>
+      </h2>
+      <p class="proposal-subtext">I want you to be mine for every Valentine's Day for the rest of our lives. Will you stay by my side forever?</p>
+      <p class="nazar-text">Nazar na lage kisiki humee 🧿🧿🧿</p>
+      <div class="button-container" id="buttonContainer">
+        <button class="yes-btn" id="yesBtn">
+          <span>Yes, A Thousand Times Yes! ♡</span>
+        </button>
+        <button class="no-btn" id="noBtn">
+          <span>No</span>
+        </button>
+      </div>
     </div>
-</section>
+  </section>
 
-  <!-- Message Box -->
+  <!-- Reason Section -->
+  <section class="reason-section reveal">
+    <div class="reason-card">
+      <h3 class="serif">A Little Secret for Mauuuuu Babyyyyy... 💖</h3>
+      <p id="reasonText">Click the heart to see why I adore you</p>
+      <button onclick="generateReason()" class="heart-pulse-btn">❤️</button>
+    </div>
+  </section>
+
+  <!-- Message Section -->
   <section class="message-section reveal">
     <div class="message-card">
       <div class="message-icon">💌</div>
-      <h3>Leave Your Heart Here</h3>
+      <h3>I Love You So Much Mauuuuu Babyyyyyyy ❤️❤️❤️</h3>
       <p class="message-subtitle">Write something that makes my heart skip a beat</p>
-      
-      <!-- FormSubmit Form (activate via email first) -->
       <form action="https://formsubmit.co/Sanketnikum@gmail.com" method="POST" id="mainForm">
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_subject" value="💕 Message from Mansi">
         <input type="hidden" name="_next" value="thankYou.html">
-        <input type="hidden" name="_template" value="box">
-        <textarea id="messageText" name="message" placeholder="Pour your heart out here..." required></textarea>
+        <textarea id="messageText" name="message" placeholder="Pour your heart out here, Mau..." required></textarea>
         <button type="submit" class="send-btn">
-          <span>Send with Love</span>
-          <span class="heart-icon">♡</span>
+          <span>Send with Love 💖</span>
         </button>
       </form>
-      
-      <!-- Alternative Email Button (if FormSubmit not activated) -->
-      <p class="alt-method">Form not working? <button type="button" class="text-link" onclick="sendViaEmail()">Click here to send via email</button></p>
     </div>
   </section>
-
-  <script>
-  function sendViaEmail() {
-    const message = document.getElementById('messageText').value;
-    if (!message) {
-      alert('Please write your message first! 💕');
-      return;
-    }
-    const subject = encodeURIComponent('💕 Message from Mansi');
-    const body = encodeURIComponent(message);
-    window.location.href = `mailto:Sanketnikum@gmail.com?subject=${subject}&body=${body}`;
-  }
-  </script>
 
   <!-- Signature -->
   <section class="signature-section reveal">
@@ -408,17 +365,24 @@
   </section>
 
 </div>
+<!-- END #mainContent -->
 
-<!-- Forever Scene -->
+<!-- Forever Scene — outside mainContent so it shows correctly -->
 <div id="foreverScene" class="forever hidden">
   <div class="forever-content">
     <div class="celebration-icon">🍓✨</div>
-    <h1>Forever Starts Now!</h1>
+    <h1 id="foreverTitle">Forever Starts Now!</h1>
+    <div class="spotify-mini-player">
+      <div class="song-info">
+        <span class="music-note">🎵</span>
+        <p>Now Playing: Our Song</p>
+      </div>
+      <div class="progress-bar-container"><div class="progress-bar"></div></div>
+    </div>
     <div id="countdown"></div>
     <p class="final-line">
-      From this moment,<br>
-      it's you and me —<br>
-      building a lifetime of memories together.
+      I Love You So Much Mauuuuu Babyyyyyyy! ❤️🌹<br>
+      From this moment, it's you and me forever.
     </p>
     <button class="continue-btn" id="continueBtn">Continue Our Journey</button>
   </div>
